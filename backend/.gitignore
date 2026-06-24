@@ -1,0 +1,9 @@
+target/
+*.class
+*.log
+.idea/
+*.iml
+.mvn/
+HELP.md
+src/main/resources/uploads/*
+!src/main/resources/uploads/.gitkeep
